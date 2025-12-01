@@ -1,0 +1,13 @@
+@"
+venv/
+data/
+data/raw/
+data/curated/
+data/warehouse.duckdb
+__pycache__/
+*.pyc
+.env
+.vscode/
+.DS_Store
+"@ > .gitignore
+

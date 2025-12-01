@@ -182,7 +182,7 @@ These insights can be visualized in notebooks or dashboards.
 
 ---
 
-## 📝 **7. Resume-Ready Project Summary**
+## 📝 **7. Project Summary**
 
 **Developed a complete end-to-end ETL/ELT pipeline integrating structured sales data and unstructured product reviews. Implemented ingestion, curation, transformation (Star Schema), and NLP-based sentiment enrichment using Python. Built an analytics warehouse in DuckDB and created SQL query layer delivering business insights. Demonstrated strong data engineering, ETL design, Python, SQL, and unstructured data processing skills.**
 

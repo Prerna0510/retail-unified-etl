@@ -188,21 +188,5 @@ These insights can be visualized in notebooks or dashboards.
 
 ---
 
-## 📌 **8. Future Enhancements**
 
-* Add Apache Kafka for real-time streaming ingestion
-* Convert pipeline to Airflow DAG
-* Deploy warehouse to cloud (AWS, IBM Cloud, etc.)
-* Add dbt-style transformations
-* Build dashboards using Power BI/Tableau
 
----
-
-If you want, I can also generate:
-
-* A professional project diagram
-* A PDF summary for your resume
-* A Jupyter notebook with visualizations
-* GitHub badges & a polished project banner
-
-Just tell me — I can produce it instantly!
